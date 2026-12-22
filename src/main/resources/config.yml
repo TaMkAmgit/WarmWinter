@@ -1,0 +1,48 @@
+# WarmWinter
+# Changes take effect after a server restart.
+# Изменения вступают в силу после перезапуска сервера.
+
+snow:
+  # Snow instead of rain in every biome where it rains in vanilla.
+  # Снег вместо дождя во всех биомах, где в ваниле идёт дождь.
+  enabled: true
+
+  # Also snow where it never rains: deserts, savannas, badlands.
+  # Снег ещё и там, где осадков не бывает: пустыня, саванна, бесплодные земли.
+  in-dry-biomes: false
+
+  # Freeze water in biomes that are normally warm.
+  # Careful: oceans, rivers and open-air farm water will turn to ice.
+  # Замерзает ли вода в обычно тёплых биомах.
+  # Осторожно: замёрзнут океаны, реки и вода на открытых фермах.
+  freeze-water: false
+
+  # Generate new chunks already covered in snow.
+  # Careful: that snow and ice stays in the world after winter.
+  # Генерировать новые чанки сразу заснеженными.
+  # Осторожно: этот снег и лёд останутся в мире и после зимы.
+  snowy-new-chunks: false
+
+campfire:
+  # Radius in blocks = base-radius + coal in the campfire.
+  # Радиус в блоках = base-radius + количество угля в костре.
+  base-radius: 4
+
+  # How much coal fits into a campfire.
+  # Сколько угля помещается в костёр.
+  max-fuel: 20
+
+  # Minutes one coal burns. The radius shrinks as coal burns away.
+  # За сколько минут сгорает один уголь. Радиус уменьшается вместе с углём.
+  minutes-per-coal: 2.0
+
+  # Also melt regular ice inside the warm zone.
+  # Топить ли обычный лёд в зоне костра.
+  melt-ice: false
+
+  # What can be used as fuel and how much coal it is worth.
+  # Чем можно топить и сколько угля это заменяет.
+  fuel:
+    COAL: 1
+    CHARCOAL: 1
+    COAL_BLOCK: 9
